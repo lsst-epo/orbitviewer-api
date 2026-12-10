@@ -1,4 +1,4 @@
-ARG BASE_TAG=k8s
+ARG BASE_TAG=latest
 # Composer dependencies
 FROM composer:2 as vendor
 COPY api/composer.json composer.json
